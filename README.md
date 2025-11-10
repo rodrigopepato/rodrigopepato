@@ -1,7 +1,7 @@
 ### 👋 Olá, eu sou o Rodrigo!
 
 Sou apaixonado por tecnologia e por tudo que envolve criar, melhorar e resolver problemas por meio do código.  
-Atualmente, trabalho como **estagiário em desenvolvimento PHP na Transoft**, onde tenho aprendido muito sobre o dia a dia de um desenvolvedor e o impacto real das soluções que construímos.  
+Atualmente, trabalho como **desenvolvedor backend PHP na Transoft**, onde tenho aprendido muito sobre o dia a dia de um desenvolvedor e o impacto real das soluções que construímos.  
 
 Gosto de desafios, de aprender fazendo e de transformar ideias em algo que realmente funcione, seja um sistema, uma automação ou um simples script que facilita a vida.
 
