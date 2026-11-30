@@ -40,8 +40,6 @@ Gosto de desafios, de aprender fazendo e de transformar ideias em algo que realm
 
 ## 💡 Um pouco sobre mim
 
-- 🎯 Buscando me tornar um **desenvolvedor backend junior**  
-- 💻 Compartilho aprendizados no meu repositório do [Desafio 100 dias programando em PHP](https://lnkd.in/dHEgQUtQ)  
 - 🥁 Também toco bateria e gosto de equilibrar código com música  
 - 🌱 Sempre aprendendo algo novo
 
